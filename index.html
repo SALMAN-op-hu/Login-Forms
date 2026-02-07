@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Form</title>
+    <title>Road to DU IBA-BBA | Preparation Guide</title>
     <style>
         * {
             margin: 0;
@@ -13,212 +13,473 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #6d28d9 100%);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        /* Starfield background effect */
-        body::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                radial-gradient(2px 2px at 20px 30px, white, rgba(255, 255, 255, 0.2)),
-                radial-gradient(2px 2px at 60px 70px, white, rgba(255, 255, 255, 0.1)),
-                radial-gradient(1px 1px at 50px 50px, white, rgba(255, 255, 255, 0.15)),
-                radial-gradient(1px 1px at 130px 80px, white, rgba(255, 255, 255, 0.08));
-            background-repeat: repeat;
-            background-size: 200px 200px;
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        /* Mountain silhouette effect */
-        body::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 250px;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250"><path fill="%23581c87" d="M0,150 Q150,80 300,120 T600,100 T900,140 L1200,150 L1200,250 L0,250 Z"/></svg>') no-repeat center bottom;
-            background-size: cover;
-            pointer-events: none;
-            z-index: 1;
-            opacity: 0.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
         }
 
         .container {
-            position: relative;
-            z-index: 2;
-        }
-
-        .login-box {
-            background: rgba(139, 92, 246, 0.3);
-            backdrop-filter: blur(10px);
-            border: 2px solid rgba(255, 255, 255, 0.2);
-            border-radius: 30px;
-            padding: 50px 40px;
-            width: 100%;
-            max-width: 400px;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-        }
-
-        h1 {
-            text-align: center;
-            color: white;
-            font-size: 32px;
-            margin-bottom: 30px;
-            font-weight: 300;
-            letter-spacing: 1px;
-        }
-
-        .input-group {
-            margin-bottom: 20px;
-            position: relative;
-        }
-
-        .input-group input {
-            width: 100%;
-            padding: 12px 15px 12px 40px;
-            background: rgba(255, 255, 255, 0.1);
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            border-radius: 25px;
-            color: white;
-            font-size: 14px;
-            outline: none;
-            transition: all 0.3s ease;
-        }
-
-        .input-group input::placeholder {
-            color: rgba(255, 255, 255, 0.6);
-        }
-
-        .input-group input:focus {
-            background: rgba(255, 255, 255, 0.15);
-            border-color: rgba(255, 255, 255, 0.5);
-            box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
-        }
-
-        .icon {
-            position: absolute;
-            left: 15px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 18px;
-        }
-
-        .options {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin: 20px 0;
-            font-size: 13px;
-        }
-
-        .remember-me {
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            color: rgba(255, 255, 255, 0.8);
-        }
-
-        .remember-me input {
-            cursor: pointer;
-            width: 16px;
-            height: 16px;
-        }
-
-        .forgot-password {
-            color: rgba(255, 255, 255, 0.8);
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        .forgot-password:hover {
-            color: white;
-        }
-
-        .login-btn {
-            width: 100%;
-            padding: 12px;
+            max-width: 1000px;
+            margin: 0 auto;
             background: white;
-            color: #7c3aed;
-            border: none;
-            border-radius: 25px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            margin-top: 10px;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
         }
 
-        .login-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
-        }
-
-        .login-btn:active {
-            transform: translateY(0);
-        }
-
-        .register-link {
-            text-align: center;
-            margin-top: 20px;
-            color: rgba(255, 255, 255, 0.8);
-            font-size: 13px;
-        }
-
-        .register-link a {
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
             color: white;
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.3s ease;
+            padding: 40px 30px;
+            text-align: center;
         }
 
-        .register-link a:hover {
-            color: #c4b5fd;
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header .date {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            border-left: 5px solid #667eea;
+            padding-left: 20px;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            color: #1e3c72;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title span {
+            font-size: 1.2em;
+        }
+
+        .topic {
+            background: #f8f9ff;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #764ba2;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .topic:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .topic-number {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+        }
+
+        .topic-list {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .topic-list li {
+            padding: 5px 0;
+            position: relative;
+        }
+
+        .topic-list li:before {
+            content: "▹";
+            position: absolute;
+            left: -15px;
+            color: #764ba2;
+            font-weight: bold;
+        }
+
+        .timeline {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #333;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .timeline-detail {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .timeline-item {
+            background: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .footer {
+            background: #1e3c72;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .footer h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .footer p {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin: 5px 0;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .section-title {
+                font-size: 1.4em;
+            }
+
+            .content {
+                padding: 20px 15px;
+            }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="login-box">
-            <h1>Login</h1>
-            
-            <form>
-                <div class="input-group">
-                    <span class="icon">👤</span>
-                    <input type="text" placeholder="Username" required>
+        <div class="header">
+            <h1>🎯 ROAD TO DU IBA-BBA</h1>
+            <div class="date">📅 Started: 07 FEB, 2026</div>
+        </div>
+
+        <div class="content">
+            <!-- QUANTITATIVE SECTION -->
+            <div class="section">
+                <h2 class="section-title"><span>🧮</span> PART 1: QUANTITATIVE (MATH) SYLLABUS</h2>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣ Arithmetic</div>
+                    <ul class="topic-list">
+                        <li>Integers (even/odd, positive/negative)</li>
+                        <li>Factors & multiples</li>
+                        <li>Prime numbers</li>
+                        <li>LCM & GCD</li>
+                        <li>Remainder theorem</li>
+                        <li>Units digit</li>
+                        <li>Absolute value</li>
+                    </ul>
                 </div>
 
-                <div class="input-group">
-                    <span class="icon">🔒</span>
-                    <input type="password" placeholder="Password" required>
+                <div class="topic">
+                    <div class="topic-number">2️⃣ Fractions & Decimals</div>
+                    <ul class="topic-list">
+                        <li>Simplification</li>
+                        <li>Operations (+ − × ÷)</li>
+                        <li>Conversion (fraction ↔ decimal ↔ percent)</li>
+                    </ul>
                 </div>
 
-                <div class="options">
-                    <label class="remember-me">
-                        <input type="checkbox">
-                        Remember me
-                    </label>
-                    <a href="#" class="forgot-password">Forgot password?</a>
+                <div class="topic">
+                    <div class="topic-number">3️⃣ Percentage</div>
+                    <ul class="topic-list">
+                        <li>Increase & decrease</li>
+                        <li>Successive percentage</li>
+                        <li>Percentage change</li>
+                        <li>Comparison by percentage</li>
+                    </ul>
                 </div>
 
-                <button type="submit" class="login-btn">Login</button>
-            </form>
+                <div class="topic">
+                    <div class="topic-number">4️⃣ Ratio & Proportion</div>
+                    <ul class="topic-list">
+                        <li>Direct proportion</li>
+                        <li>Inverse proportion</li>
+                        <li>Mixture ratio</li>
+                        <li>Partnership problems</li>
+                    </ul>
+                </div>
 
-            <p class="register-link">Don't have an account? <a href="#">Register</a></p>
+                <div class="topic">
+                    <div class="topic-number">5️⃣ Average</div>
+                    <ul class="topic-list">
+                        <li>Simple average</li>
+                        <li>Weighted average</li>
+                        <li>Combined average</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">6️⃣ Profit, Loss & Discount</div>
+                    <ul class="topic-list">
+                        <li>Cost price, selling price</li>
+                        <li>Marked price</li>
+                        <li>Successive discount</li>
+                        <li>Profit-loss percentage</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">7️⃣ Time & Work</div>
+                    <ul class="topic-list">
+                        <li>Work efficiency</li>
+                        <li>Combined work</li>
+                        <li>Pipes & cistern</li>
+                        <li>Work & wages</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">8️⃣ Time, Speed & Distance</div>
+                    <ul class="topic-list">
+                        <li>Relative speed</li>
+                        <li>Average speed</li>
+                        <li>Trains</li>
+                        <li>Boats & streams</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">9️⃣ Algebra</div>
+                    <ul class="topic-list">
+                        <li>Linear equations</li>
+                        <li>Quadratic equations</li>
+                        <li>Inequalities</li>
+                        <li>Algebraic expressions</li>
+                        <li>Exponents & roots</li>
+                        <li>Polynomials</li>
+                        <li>Word problems with algebra</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">🔟 Geometry (Plane Geometry)</div>
+                    <ul class="topic-list">
+                        <li>Lines & angles</li>
+                        <li>Triangles (area, similarity, Pythagoras)</li>
+                        <li>Quadrilaterals</li>
+                        <li>Circles (radius, diameter, tangent, chord)</li>
+                        <li>Polygons</li>
+                        <li>Perimeter & area</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣1️⃣ Coordinate Geometry</div>
+                    <ul class="topic-list">
+                        <li>Distance formula</li>
+                        <li>Midpoint</li>
+                        <li>Equation of straight line</li>
+                        <li>Slope</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣2️⃣ Mensuration (3D Geometry)</div>
+                    <ul class="topic-list">
+                        <li>Cube, cuboid</li>
+                        <li>Cylinder</li>
+                        <li>Cone</li>
+                        <li>Sphere</li>
+                        <li>Surface area & volume</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣3️⃣ Data Interpretation</div>
+                    <ul class="topic-list">
+                        <li>Table</li>
+                        <li>Bar chart</li>
+                        <li>Line graph</li>
+                        <li>Pie chart</li>
+                        <li>Mean/median from data</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣4️⃣ Probability</div>
+                    <ul class="topic-list">
+                        <li>Basic probability</li>
+                        <li>Independent events</li>
+                        <li>Complement</li>
+                        <li>Simple counting</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣5️⃣ Permutation & Combination</div>
+                    <ul class="topic-list">
+                        <li>Factorial</li>
+                        <li>Arrangement</li>
+                        <li>Selection</li>
+                        <li>Word problems</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣6️⃣ Sets</div>
+                    <ul class="topic-list">
+                        <li>Venn diagram</li>
+                        <li>Union, intersection</li>
+                        <li>Word problems</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- VERBAL SECTION -->
+            <div class="section">
+                <h2 class="section-title"><span>📖</span> PART 2: VERBAL (ENGLISH) SYLLABUS</h2>
+                <p style="margin-bottom: 20px; font-style: italic; color: #666;">For GRE past paper solving & IBA advantage</p>
+
+                <div class="topic">
+                    <div class="topic-number">1️⃣ Vocabulary</div>
+                    <ul class="topic-list">
+                        <li>Synonyms</li>
+                        <li>Antonyms</li>
+                        <li>Word usage</li>
+                        <li>Contextual meaning</li>
+                        <li>Idioms & phrases</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">2️⃣ Sentence Completion (GRE style)</div>
+                    <ul class="topic-list">
+                        <li>Single blank</li>
+                        <li>Double blank</li>
+                        <li>Triple blank</li>
+                        <li>Logical word fitting</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">3️⃣ Sentence Equivalence</div>
+                    <ul class="topic-list">
+                        <li>Meaning similarity</li>
+                        <li>Tone matching</li>
+                        <li>Pair words with same meaning</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">4️⃣ Reading Comprehension</div>
+                    <ul class="topic-list">
+                        <li>Main idea</li>
+                        <li>Inference</li>
+                        <li>Tone</li>
+                        <li>Vocabulary in context</li>
+                        <li>Fact vs opinion</li>
+                        <li>Author's purpose</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">5️⃣ Grammar (Core)</div>
+                    <ul class="topic-list">
+                        <li>Parts of speech</li>
+                        <li>Subject–verb agreement</li>
+                        <li>Tense</li>
+                        <li>Articles</li>
+                        <li>Prepositions</li>
+                        <li>Conjunctions</li>
+                        <li>Voice (active/passive)</li>
+                        <li>Narration</li>
+                        <li>Modifiers</li>
+                        <li>Parallelism</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">6️⃣ Error Detection</div>
+                    <ul class="topic-list">
+                        <li>Wrong verb</li>
+                        <li>Wrong preposition</li>
+                        <li>Wrong article</li>
+                        <li>Wrong structure</li>
+                    </ul>
+                </div>
+
+                <div class="topic">
+                    <div class="topic-number">7️⃣ Logical Meaning Questions</div>
+                    <ul class="topic-list">
+                        <li>Cause–effect</li>
+                        <li>Contrast</li>
+                        <li>Conclusion</li>
+                        <li>Assumption</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- LOGICAL REASONING SECTION -->
+            <div class="section">
+                <h2 class="section-title"><span>🧠</span> PART 3: LOGICAL REASONING</h2>
+                <p style="margin-bottom: 20px; font-style: italic; color: #666;">Useful for both GRE & IBA</p>
+
+                <div class="topic">
+                    <ul class="topic-list">
+                        <li>Series (number & letter)</li>
+                        <li>Odd one out</li>
+                        <li>Coding–decoding</li>
+                        <li>Direction sense</li>
+                        <li>Blood relation</li>
+                        <li>Syllogism</li>
+                        <li>Statement & conclusion</li>
+                        <li>Analytical puzzles</li>
+                        <li>Pattern recognition</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- TIMELINE -->
+            <div class="timeline">
+                <div>⏰ <span class="highlight">1.5 YEARS</span> TO ADMISSION TEST - HOPING FOR GREAT PREPARATION!</div>
+                <div class="timeline-detail">
+                    <div class="timeline-item">
+                        📊 <strong>2026:</strong> Quantitative & Analytical
+                    </div>
+                    <div class="timeline-item">
+                        📚 <strong>2027:</strong> English Preparation
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <h3>✍️ By SALMAN HOSEN</h3>
+            <p>🏫 Aiming from GOVT BANGLA COLLEGE, DHAKA</p>
+            <p>🎓 HSC-27 (SCIENCE)</p>
+            <p style="margin-top: 15px; font-size: 0.9em; opacity: 0.8;">💪 Consistency is the key to success!</p>
         </div>
     </div>
 </body>
